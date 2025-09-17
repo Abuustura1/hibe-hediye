@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Doğum Günü Sürprizi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top">
+      <h1>Özel Sürpriz</h1>
+      <p class="sub">Telefon aç — "Başla"ya dokun — sonra mikrofona üfle 🎂</p>
+    </header>
+
+    <!-- Son yazı -->
+    <div id="caption" class="caption"></div>
+
+    <section class="stage">
+      <div class="cake-wrap">
+        <svg id="cakeSvg" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet">
+          <ellipse cx="300" cy="520" rx="180" ry="28" fill="rgba(0,0,0,0.25)" />
+          <g id="cake-body">
+            <rect x="100" y="290" width="400" height="160" rx="36" ry="36" class="cake-layer bottom-layer"/>
+            <rect x="120" y="250" width="360" height="120" rx="30" ry="30" class="cake-layer middle-layer"/>
+            <rect x="140" y="220" width="320" height="80" rx="24" ry="24" class="cake-layer top-layer"/>
+            <path class="icing" d="M130 250 Q200 200 300 220 T470 250 Q430 230 370 240 T130 250 Z"/>
+          </g>
+          <g id="candles">
+            <g class="candle" id="c1" transform="translate(230,170)">
+              <rect x="-10" y="40" width="20" height="80" rx="6" class="candle-body"/>
+              <rect x="-4" y="34" width="8" height="12" class="wick"/>
+              <g class="flame" transform="translate(0,32)">
+                <path d="M0 -18 C6 -12 6 -6 0 0 C-6 -6 -6 -12 0 -18 Z" class="flame-shape"/>
+                <path d="M0 -14 C3 -10 3 -7 0 -4 C-3 -7 -3 -10 0 -14 Z" class="flame-core"/>
+              </g>
+            </g>
+            <g class="candle" id="c2" transform="translate(370,170)">
+              <rect x="-10" y="40" width="20" height="80" rx="6" class="candle-body"/>
+              <rect x="-4" y="34" width="8" height="12" class="wick"/>
+              <g class="flame" transform="translate(0,32)">
+                <path d="M0 -18 C6 -12 6 -6 0 0 C-6 -6 -6 -12 0 -18 Z" class="flame-shape"/>
+                <path d="M0 -14 C3 -10 3 -7 0 -4 C-3 -7 -3 -10 0 -14 Z" class="flame-core"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="btn-row">
+        <button id="startBtn" class="btn primary">Başla (Mikrofonu Aç)</button>
+        <button id="manualBtn" class="btn ghost" style="display:none;">Söndür (Elle)</button>
+        <button id="resetBtn" class="btn secondary" style="display:none;">Sıfırla</button>
+      </div>
+    </section>
+  </main>
+ 
+  <script src="script.js"></script>
+  <!-- Sağ alt köşe yazısı -->
+<div id="signature">yapan: ömer</div>
+<audio id="clapSound" src="https://actions.google.com/sounds/v1/ambiences/applause.ogg" preload="auto"></audio>
+
+</body>
+</html>
